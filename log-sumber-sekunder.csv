@@ -1,0 +1,19 @@
+id,sumber,jenis,dipakai untuk,bukti utama,keterbatasan,tanggal akses,url
+S1,"OJK (2026a, 2026b) PADK 2/2026",Regulasi,"Syarat usia, penghasilan, batas fasilitas",Usia min. 18 tahun atau menikah; penghasilan bruto min. Rp3 juta/bulan; maks. tiga perusahaan pembiayaan,Hanya perusahaan pembiayaan,2026-12-20,
+S2,Warta Ekonomi (2026); Demokratis (2026),Media,"Outstanding, pertumbuhan, NPF, jumlah penyelenggara","Rp13,64 T multifinance; Rp32,13 T bank; yoy 54,65% menjadi 25,70%",Wajib diverifikasi ke rilis OJK/BI,2026-12-21,
+S3,Investortrust (2026),Media,NPF Mei dan Sep,"NPF 3,44% dan 3,12%",Wajib diverifikasi ke rilis OJK/BI,2026-12-21,
+S4,Infobanknews (2026),Media,Batas fasilitas dan rasio pembayaran,"DSR 40% (2027-2028), 30% (2029)",Dikutip media,2026-12-21,
+S5,RRI (2026),Media,Transaksi pembayaran digital,"6,11 miliar transaksi, +40,36% yoy",Tidak memisahkan Gen Z,2026-12-21,
+S6,Aktual (2026),Media,QRIS semester I 2026,"12,55 miliar transaksi, +100,12%",Tidak memisahkan Gen Z,2026-12-21,
+J1,deHaan et al. (2024),Jurnal,Dampak biaya pengguna BNPL,"10,6 juta konsumen AS",Konteks AS,,https://doi.org/10.1287/mnsc.2022.03266
+J2,Maesen & Ang (2024/2025),Jurnal,Frekuensi dan nilai belanja,Data peritel AS dan eksperimen,Konteks ritel AS,,https://doi.org/10.1177/00222429241282414
+J3,Ashby et al. (2025),Jurnal,Harga per cicilan terasa murah,Belanja naik,Bukan Indonesia,,https://doi.org/10.1016/j.jretai.2025.01.003
+J4,Gerrans et al. (2022),Jurnal,Literasi keuangan dan persepsi manfaat,Survei dewasa muda Australia,Bukan kausal; belum ada di daftar pustaka,,
+J5,Powell et al. (2023),Jurnal,Kesejahteraan finansial,"Survei 360 pengguna, SEM",Laporan diri; belum ada di daftar pustaka,,
+J6,Schomburgk & Hoffmann (2022/2023),Jurnal,Mindfulness dan pemakaian BNPL,Kontrol diri menurunkan pemakaian,Bukan Indonesia,,https://doi.org/10.1108/ejm-11-2021-0923
+J7,Aisjah (2024),Jurnal,Niat pakai BNPL mahasiswa,354 mahasiswa Indonesia,"Niat, bukan perilaku",,https://doi.org/10.1080/23311886.2024.2306705
+J8,Agustin et al. (2025),Jurnal,Impulsivitas dan kesejahteraan,327 responden Indonesia,Bukan Gen Z,,https://doi.org/10.29244/jcs.10.3.535-553
+J9,Fasha et al. (2025),Jurnal,Promosi dan pembelian impulsif,"230 pengguna Batam, PLS-SEM",Hanya Batam,,https://doi.org/10.37253/jgbmr.v7i2.11436
+J10,Juita et al. (2024),Jurnal data,Dataset pembelian impulsif,810 konsumen daring Indonesia,Deskripsi dataset,,https://doi.org/10.1016/j.dib.2024.110500
+P1,Mayblum & Mayblum (2022a),Paten AS,Rancangan transaksi digital,US 2022/0122062 A1,Tanpa data empiris,,https://lens.org/180-102-094-601-24X
+P2,Mayblum & Mayblum (2022b),Paten WO,Rancangan transaksi digital,WO 2022/147144 A1,Sama dengan P1,,https://lens.org/166-518-298-816-658

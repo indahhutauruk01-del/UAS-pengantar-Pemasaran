@@ -1,0 +1,20 @@
+kelompok,item,nilai
+Funnel,Impresi,500000
+Funnel,"Klik (1,5%)",7500
+Funnel,Instal (40%),3000
+Funnel,Lolos KYC (60%),1800
+Funnel,Aktif (55%),990
+Funnel,Pengguna paylater (25%),247.5
+Unit ekonomi,CAC (Rp),60606
+Unit ekonomi,CLV tanpa diskonto (Rp),88125
+Unit ekonomi,CLV/CAC,1.45
+Unit ekonomi,Payback (bulan),17.2
+A/B,Impresi per pesan,40000
+A/B,Klik A,880
+A/B,Klik B,760
+A/B,Terlambat >7 hari A,0.09
+A/B,Terlambat >7 hari B,0.07
+A/B,z (CTR),2.99
+Skenario,Pengguna bln-12 Rendah,2262
+Skenario,Pengguna bln-12 Dasar,3646
+Skenario,Pengguna bln-12 Tinggi,5470
